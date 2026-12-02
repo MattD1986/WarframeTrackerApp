@@ -7,7 +7,7 @@ Still tracking your Prime parts in a spreadsheet? Tired of spending more time up
 Check off blueprints and components as you farm them, see your overall mastery progress at a glance, and look up relic drops in seconds - all saved locally on your PC.
 
 
-[**Download here**](https://github.com/MattD1986/WarframeTrackerApp/releases/download/warframe/warframeApp_1.3.0_x64-setup.exe)
+[**Download latest release**](https://github.com/MattD1986/WarframeTrackerApp/releases/latest)
 
 _______________________________________________________________________________________________________________________________________
 

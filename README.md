@@ -16,9 +16,6 @@ ________________________________________________________________________________
 
 <img width="1362" height="886" alt="overview" src="https://github.com/user-attachments/assets/bb896637-1909-4fce-8502-56193f47e4c6" />
 
-_**windowed**_
-<img width="1362" height="891" alt="tracking_1" src="https://github.com/user-attachments/assets/f069b348-8923-477d-bf9c-0ae9c96912bc" />
+<img width="2558" height="1390" alt="new_naming_screen" src="https://github.com/user-attachments/assets/b214c7bc-54fa-4b73-a303-15185dc283e3" />
 
-**_fullscreen_**
-<img width="2559" height="1390" alt="tracking_2_fullscreen" src="https://github.com/user-attachments/assets/c0b35dfa-ddd5-4cc6-be86-52fe2d655dd5" />
 
